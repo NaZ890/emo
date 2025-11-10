@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: rgb(106, 120, 221);
+      }
+      h1 {
+        text-align: center;
+        color: rgb(37, 1, 69);
+        display: block;
+        font-size: 2em;
+        margin-top: 0.67;
+        font-weight: bolder;
+      }
+      h2 {
+        text-align: center;
+        color: rgb(29, 31, 120);
+        border: 1px solid rgb(47, 74, 207);
+        background-color: rgb(227, 236, 58);
+      }
+      .one {
+        display: block;
+        margin: auto;
+        padding: 20px;
+        border-radius: 40px;
+      }
+      .two {
+        display: block;
+        margin: auto;
+        padding: 30px;
+        border-radius: 50px;
+      }
+      p {
+        color: rgb(118, 76, 138);
+        font-size: larger;
+        font-weight: bolder;
+        font-family: arial, sans-serif;
+
+        text-align: justify;
+        text-size-adjust: 200px;
+        margin: auto;
+      }
+      .box-container {
+        background-color: rgb(113, 236, 255);
+        border: 1px solid #ccc;
+        padding: 20px;
+      }
+      button {
+        display: block;
+        margin: auto;
+        background: rgb(2, 21, 90);
+        color: rgb(255, 255, 255);
+        font-size: 18px;
+        padding: 20px 30px;
+        border: none;
+        border-radius: 30px;
+        box-shadow: 5px 5px 5pxrgba (0, 0, 0, 0.3);
+        transition: all 200mm ease-in-out;
+      }
+      button:hover {
+        cursor: pointer;
+        opacity: 0.9;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>EMO</h1>
+    <h2>The Coolest AI Desktop Pet</h2>
+    <img
+      class="one"
+      src="https://avatars.mds.yandex.net/i?id=0258633bb46c57abac3efba9769c72db125b609d-8187788-images-thumbs&n=13"
+      alt=""
+    />
+    <div class="box-container">
+      <p>
+        Built with multiple sensors and cutting-edge techs, Emo is a cool
+        desktop AI robot pet with character that can self-explore the world and
+        react to you with 1000+ faces and movements.Emo is curious and
+        inquisitive about the world around him. He moves independently to
+        explore his surroundings on his own. <br />
+        He tracks sounds, recognizes people (up to 10 people) and objects and
+        expertly navigates your desktop without ever falling off. Emo makes
+        decisions on his own and his personality evolves based on his
+        surroundings and your interactions. If you try to interrupt what he is
+        doing, he might even get a little annoyed.
+      </p>
+    </div>
+
+    <img
+      class="two"
+      src="https://avatars.mds.yandex.net/i?id=e48601d2dfc5a4c447ecba862079e260889fbdf6-6458590-images-thumbs&n=13"
+      alt=""
+    />
+    <br />
+    <div class="box-container">
+      <p>
+        Artificial intelligence would be the ultimate version of Google. The
+        ultimate search engine that would understand everything on the web. It
+        would understand exactly what you wanted, and it would give you the
+        right thing. Were nowhere near doing that now. However, we can get
+        incrementally closer to that, and that is basically what we work on.”
+      </p>
+    </div>
+
+    <br />
+    <strong
+      ><a href="https://living.ai/emo/" target="_blank" class="learn-more"
+        >learn-more on wikipedia</a
+      >
+    </strong>
+    <img
+      class="two"
+      src="https://avatars.mds.yandex.net/i?id=19e53c517ddc6026e139106b2019f2564228e67e-8496994-images-thumbs&n=13"
+      alt=""
+    />
+    <button class="buy-button">ORDER NOW</button>
+    <br />
+    <script>
+      function buy() {
+        let name = prompt("what is your name");
+        let address = prompt("what is your address");
+
+        {
+          alert("Hi " + name + " ,emo will be delivered to you tomorrow");
+        }
+      }
+      let buyButton = document.querySelector(".buy-button");
+      buyButton.addEventListener("click", buy);
+    </script>
+  </body>
+</html>
